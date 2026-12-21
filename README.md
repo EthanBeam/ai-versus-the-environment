@@ -1,6 +1,5 @@
 # AI Versus the Environment
 
-**Ethan Beam**
 Research Paper for Social Implications of Computing · April 24, 2025
 
 📄 [Read the full paper (PDF)](AI-Versus-the-Environment.pdf)
